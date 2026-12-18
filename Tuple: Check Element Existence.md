@@ -14,6 +14,7 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 
 
 ## Output
-<img width="1265" height="140" alt="Screenshot 2026-12-18 134734" src="https://github.com/user-attachments/assets/327e42fd-5f51-44bd-a65e-1fa2e85ac907" />
+<img width="1262" height="307" alt="Screenshot 2026-12-18 134742" src="https://github.com/user-attachments/assets/538296d2-d758-4f24-aef9-92b2bbdba7a8" />
+
 
 ## Result
